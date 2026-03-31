@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Cache files
+headsigns-cache.json
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables (if added later)
+.env
+.env.local

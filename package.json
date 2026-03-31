@@ -1,0 +1,15 @@
+{
+  "name": "mta-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time MTA train schedule dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "express": "^4.18.2",
+    "gtfs-realtime-bindings": "^1.1.1",
+    "node-fetch": "^2.7.0"
+  }
+}
